@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MathGame/MathGame.vcxproj" Id="24c79392-c54d-4c67-868e-1e140de2c4f9" />
+</Solution>

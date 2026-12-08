@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\Snacks \u0026 Pastimes\\MathGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24C79392-C54D-4C67-868E-1E140DE2C4F9}|MathGame\\MathGame.vcxproj|C:\\Users\\hp\\Desktop\\Snacks \u0026 Pastimes\\MathGame\\MathGame\\MathGame.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{24C79392-C54D-4C67-868E-1E140DE2C4F9}|MathGame\\MathGame.vcxproj|solutionrelative:MathGame\\MathGame.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MathGame.cpp",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Snacks \u0026 Pastimes\\MathGame\\MathGame\\MathGame.cpp",
+              "RelativeDocumentMoniker": "MathGame\\MathGame.cpp",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Snacks \u0026 Pastimes\\MathGame\\MathGame\\MathGame.cpp",
+              "RelativeToolTip": "MathGame\\MathGame.cpp",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAQwHIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-08-06T15:15:53.543Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
